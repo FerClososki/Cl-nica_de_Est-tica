@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif
+}
+
+body {
+    background: #0f0f0f;
+    color: #fff
+}
+
+header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+}
+
+header h1 {
+    font-weight: 600
+}
+
+nav a {
+    color: #fff;
+    margin-left: 20px;
+    text-decoration: none;
+    transition: .3s
+}
+
+nav a:hover {
+    color: #ff9eb5
+}
+
+.banner {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.8)),
+        url('https://images.unsplash.com/photo-1600334129128-685c5582fd35');
+    background-size: cover;
+    background-position: center;
+}
+
+.banner h2 {
+    font-size: 3rem;
+    animation: fadeUp 1s ease
+}
+
+.banner p {
+    margin-top: 10px;
+    opacity: .8
+}
+
+section {
+    padding: 100px 20px;
+    text-align: center
+}
+
+.sobre {
+    max-width: 800px;
+    margin: auto;
+    animation: fadeUp 1s ease
+}
+
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center
+}
+
+.galeria img {
+    width: 280px;
+    height: 200px;
+    object-fit: cover;
+    margin: 10px;
+    border-radius: 15px;
+    transition: .4s
+}
+
+.galeria img:hover {
+    transform: scale(1.05)
+}
+
+.card {
+    background: #1a1a1a;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    max-width: 400px;
+    margin: auto
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 8px;
+    background: #2a2a2a;
+    color: #fff
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(45deg, #25D366, #1ebe5d);
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    transition: .3s
+}
+
+button:hover {
+    transform: scale(1.05)
+}
+
+footer {
+    padding: 40px;
+    background: #111;
+    text-align: center
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px)
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0)
+    }
+}
+/* RESPONSIVO */
+@media(max-width:768px){
+  .banner h2{font-size:2rem}
+  header{padding:15px 20px}
+  nav{display:flex;flex-wrap:wrap;justify-content:center;margin-top:10px}
+  nav a{margin:5px 10px;font-size:14px}
+}
+  header{padding:15px 20px}
+  nav{display:none}
